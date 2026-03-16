@@ -1,0 +1,39 @@
+[
+  {
+    "location": "portal",
+    "key": "portal-admin",
+    "label": "Administrador",
+    "path": "/admin",
+    "permission": "admin.access",
+    "allow_if_has_visible_admin_menu": true,
+    "icon": "shield-checkmark-outline",
+    "default": true
+  },
+  {
+    "location": "admin",
+    "key": "group-users",
+    "label": "Usuarios",
+    "icon": "people-outline",
+    "order": 100
+  },
+  {
+    "location": "admin",
+    "key": "admin-users",
+    "parent_key": "group-users",
+    "label": "Usuarios",
+    "path": "/users",
+    "permission": "users.read",
+    "icon": "person-outline",
+    "order": 110
+  },
+  {
+    "location": "admin",
+    "key": "admin-roles",
+    "parent_key": "group-users",
+    "label": "Roles",
+    "path": "/roles",
+    "permission": "roles.read",
+    "icon": "key-outline",
+    "order": 120
+  }
+]

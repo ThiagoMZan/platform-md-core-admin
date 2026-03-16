@@ -1,0 +1,11 @@
+{
+  "id": "roles.form",
+  "title": "roles.title",
+  "fields": [
+    { "key": "id", "type": "text", "label": "roles.fields.id", "required": false, "readonly": true },
+    { "key": "key", "type": "text", "label": "roles.fields.key", "required": true },
+    { "key": "name", "type": "text", "label": "roles.fields.name", "required": true },
+    { "key": "description", "type": "textarea", "label": "roles.fields.description", "required": false },
+    { "key": "inactive", "type": "checkbox", "label": "roles.fields.inactive", "required": false }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "users.source",
+  "table": "users",
+  "defaultSort": { "by": "created_at", "dir": "desc" },
+  "fields": ["name", "email", "inactive"]
+}

@@ -1,0 +1,14 @@
+{
+  "users.title": "Usuarios",
+  "users.fields.id": "ID",
+  "users.fields.name": "Nome",
+  "users.fields.email": "E-mail",
+  "users.fields.password": "Senha",
+  "users.fields.inactive": "Inativo",
+  "roles.title": "Roles",
+  "roles.fields.id": "ID",
+  "roles.fields.key": "Key",
+  "roles.fields.name": "Nome",
+  "roles.fields.description": "Descricao",
+  "roles.fields.inactive": "Inativo"
+}

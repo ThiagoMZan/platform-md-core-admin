@@ -1,0 +1,6 @@
+{
+  "id": "roles.source",
+  "table": "roles",
+  "defaultSort": { "by": "name", "dir": "asc" },
+  "fields": ["key", "name", "inactive"]
+}

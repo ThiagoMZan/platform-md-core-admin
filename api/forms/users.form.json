@@ -1,0 +1,11 @@
+{
+  "id": "users.form",
+  "title": "users.title",
+  "fields": [
+    { "key": "id", "type": "text", "label": "users.fields.id", "required": false, "readonly": true },
+    { "key": "name", "type": "text", "label": "users.fields.name", "required": true },
+    { "key": "email", "type": "email", "label": "users.fields.email", "required": true },
+    { "key": "password", "type": "password", "label": "users.fields.password", "required": false },
+    { "key": "inactive", "type": "checkbox", "label": "users.fields.inactive", "required": false }
+  ]
+}

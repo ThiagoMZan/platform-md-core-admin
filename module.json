@@ -1,0 +1,7 @@
+{
+  "id": "core-admin",
+  "name": "Core Admin",
+  "version": "1.0.0",
+  "order": 50,
+  "dependencies": {}
+}

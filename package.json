@@ -1,0 +1,10 @@
+{
+  "name": "@saas-platform/core-admin",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Modulo core-admin da plataforma",
+  "saasPlatform": {
+    "moduleManifest": "./module.json"
+  }
+}
